@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(194, 221, 231);
+    justify-content: center;
+    text-align: center;
+}
+
+.mole{
+    background-color: rgb(158, 170, 170);
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    padding: 30px
+    
+}
+
+.button-container{
+    padding: 30px;
+}
